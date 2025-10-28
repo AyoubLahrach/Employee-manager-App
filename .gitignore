@@ -1,0 +1,15 @@
+# === Backend (Spring Boot) ===
+backend/target/
+backend/.idea/
+backend/*.iml
+
+# === Frontend (Angular) ===
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.vscode/
+
+# === Common / System Files ===
+.DS_Store
+.env
+*.log
